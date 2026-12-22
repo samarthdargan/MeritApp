@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    background-color: #FAF8F5;
+    color: #1F2428;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #D5CFC5 transparent;
+  }
+}
+
+.margin-prose {
+  font-family: 'Georgia', 'Charter', 'Cambria', serif;
+}
